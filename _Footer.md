@@ -1,1 +1,1 @@
-Special thank you to @Quackster
+Special thank you to @Quackster. Without him this project wouldn't exist. 
